@@ -12,6 +12,6 @@ Featured Projects
 2. Integrated Library Management System (ILMS) - Built with Node.js, Prisma & PostgreSQL
 3. Educational Video Series - Video Editing & Content Creation Strategy for Social Media
 Connect with Me
-- YouTube:- [@asterfisseha1](https://youtube.com/@asterfisseha1)
+- YouTube:- [@asterfisseha2112](https://youtube.com/@asterfisseha2112)
 - TikTok:- [@asterfisseha1](https://tiktok.com/@asterfisseha1)
 - LinkedIn: [Your LinkedIn Profile]
