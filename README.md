@@ -13,5 +13,5 @@ Featured Projects
 3. Educational Video Series - Video Editing & Content Creation Strategy for Social Media
 Connect with Me
 - YouTube:- [@asterfisseha2112](https://youtube.com/@asterfisseha2112)
-- TikTok:- [@asterfisseha1](https://tiktok.com/@asterfisseha1)
+- TikTok:- [@asterfisseha1](https://tiktok.com/asterfisseha1)
 - LinkedIn: [Your LinkedIn Profile]
